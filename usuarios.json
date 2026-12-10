@@ -21,6 +21,11 @@
       "usuario": "asalgado",
       "acceso": "todos",
       "hash": "e4b6e7176126da7497311bee46b48235392fe9d9364c78c5e5e384fab26ef5a8"
+    },
+    {
+      "usuario": "sonacol",
+      "acceso": "sonacol",
+      "hash": "f64bee12075911a63ab54663bb691a12e9be60ee932018755b25578d9ed8ba1d"
     }
   ]
 }
